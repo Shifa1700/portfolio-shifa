@@ -41,7 +41,7 @@ portfolio-shifa/
 
 ## 📬 Contact
 - 📧 Email: shifanaz2026@gmail.com
-- 🌐 Portfolio:
+- 🌐 Portfolio: https://shifa1700.github.io/portfolio-shifa/
 - 💼 LinkedIn: www.linkedin.com/in/shifa-naz-862320416
 
 ---
